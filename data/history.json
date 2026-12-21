@@ -19,9 +19,9 @@
       "EUR_EGP": {
         "official": null,
         "market": {
-          "value": 57.9094,
+          "value": 57.7874,
           "unit": "EGP per EUR",
-          "as_of": "2026-12-19",
+          "as_of": "2026-12-20",
           "source_name": "Exchange API (open data)",
           "source_url": "https://github.com/fawazahmed0/exchange-api",
           "status": "fresh",
@@ -57,7 +57,7 @@
         "as_of": "2026-05-14",
         "source_name": "Central Bank of Egypt",
         "source_url": "https://www.cbe.org.eg",
-        "status": "check",
+        "status": "stale",
         "previous_value": 19.5
       },
       "overnight_deposit": {
@@ -66,7 +66,7 @@
         "as_of": "2026-05-14",
         "source_name": "Central Bank of Egypt",
         "source_url": "https://www.cbe.org.eg",
-        "status": "check",
+        "status": "stale",
         "previous_value": 19.0
       },
       "overnight_lending": {
@@ -75,7 +75,7 @@
         "as_of": "2026-05-14",
         "source_name": "Central Bank of Egypt",
         "source_url": "https://www.cbe.org.eg",
-        "status": "check",
+        "status": "stale",
         "previous_value": 20.0
       }
     }
