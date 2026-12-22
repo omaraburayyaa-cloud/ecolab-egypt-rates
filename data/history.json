@@ -19,9 +19,9 @@
       "EUR_EGP": {
         "official": null,
         "market": {
-          "value": 57.7874,
+          "value": 57.9517,
           "unit": "EGP per EUR",
-          "as_of": "2026-12-20",
+          "as_of": "2026-12-21",
           "source_name": "Exchange API (open data)",
           "source_url": "https://github.com/fawazahmed0/exchange-api",
           "status": "fresh",
